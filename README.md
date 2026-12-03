@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-French-Toast-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-French-Toast-Day
 
+![Demo GIF of Happy-French-Toast-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-French-Toast-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-French-Toast-Day` is a HTML/CSS/JavaScript project.
